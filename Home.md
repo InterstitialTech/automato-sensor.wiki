@@ -1,0 +1,1 @@
+Welcome to the automato-sensor wiki. This is a place to host documentation about the automato-sensor project.
